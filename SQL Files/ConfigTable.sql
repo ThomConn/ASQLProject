@@ -1,3 +1,6 @@
+USE "FogLampAssemblyCT"
+GO
+
 CREATE TABLE ConfigTable(
 WorkstationID INT PRIMARY KEY,
 WorkHours INT NOT NULL,

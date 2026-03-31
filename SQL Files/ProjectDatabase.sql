@@ -1,45 +1,62 @@
-CREATE DATABASE FogLampAssemblyCT;
+USE master
+GO
 
+IF exists (SELECT * FROM sysdatabases WHERE NAME = 'FogLampAssemblyCT')
+	DROP DATABASE FogLampAssemblyCT
 
+CREATE DATABASE FogLampAssemblyCT
+GO
 
+USE "FogLampAssemblyCT"
+GO
 
 CREATE TABLE Parts
 (
-PartID INT,
-PartName nvarchar(255),
-RefillAmount INT
+PartID INT PRIMARY KEY,
+PartName nvarchar(255) NOT NULL,
+RefillAmount INT NOT NULL
 );
 
 CREATE TABLE EmployeeTypes
 (
-EmployeeType nvarchar(255),
-AvgBuildTime INT,
-SkillVariance DEC,
-DefectRate DEC
+EmployeeType nvarchar(255) PRIMARY KEY
+CONSTRAINT chk_EmpType CHECK (EmployeeType IN ('Rookie' , 'Normal' , 'Super')),
+AvgBuildTime INT NOT NULL,
+SkillVariance DEC NOT NULL,
+DefectRate DEC NOT NULL
 );
 
 CREATE TABLE Bins
 (
-BinID INT,
-PartID INT,
+BinID INT PRIMARY KEY,
+PartID INT FOREIGN KEY
+REFERENCES "Parts" ("PartID")
 );
 
 CREATE TABLE Employees
 (
-EmployeeID INT,
-EmployeeType nvarchar(255),
+EmployeeID INT PRIMARY KEY,
+EmployeeType nvarchar(255) FOREIGN KEY
+REFERENCES "EmployeeTypes" ("EmployeeType"),
 FirstName nvarchar(255),
 LastName nvarchar(255)
 );
 
 CREATE TABLE Workstation
 (
-WorkstationID INT,
-EmployeID INT,
-Bin1ID INT,
-Bin2ID INT,
-Bin3ID INT,
-Bin4ID INT,
-Bin5ID INT,
-Bin6ID INT
+WorkstationID INT PRIMARY KEY,
+EmployeeID INT UNIQUE FOREIGN KEY
+REFERENCES "Employees" ("EmployeeID"),
+HarnessBinID INT UNIQUE FOREIGN KEY
+REFERENCES "Bins" ("BinID"),
+ReflectorBinID INT UNIQUE FOREIGN KEY
+REFERENCES "Bins" ("BinID"),
+HousingBinID INT UNIQUE FOREIGN KEY
+REFERENCES "Bins" ("BinID"),
+LensBinID INT UNIQUE FOREIGN KEY
+REFERENCES "Bins" ("BinID"),
+BulbBinID INT UNIQUE FOREIGN KEY
+REFERENCES "Bins" ("BinID"),
+BezelBinID INT UNIQUE FOREIGN KEY
+REFERENCES "Bins" ("BinID")
 );

@@ -38,6 +38,30 @@ namespace Server
             return value;
         }
 
+        internal bool validCommand(string testCommand)
+        {
+            bool result = true;
+
+            string[] commands = testCommand.Split(':');
+
+            if (commands.Length != 4)
+            {
+                UI.ErrorMessage("Invalid command string.");
+                result = false;
+            }
+
+            if (result != false)
+            {
+                //Validate
+                //1 IP
+                //2 Port
+            }
+
+            return result;
+        }
+
+
+
     }
 }
 /*

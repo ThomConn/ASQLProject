@@ -1,22 +1,39 @@
-﻿using Server;
+﻿/*
+* FILE 		: Program.cs
+* PROJECT 	: AdvancedSQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-02
+*/
+using Server;
 using System.Configuration;
+using System.Data;
 using System.Net;
 using System.Net.Sockets;
 using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
+/*
+* NAME		: Program
+* Purpose 	: The main program for the server.
+*/
 internal class Program
 {
-    
     private static async Task Main(string[] args)
     {
         Validation valid = new Validation();
+        DatabaseBuilder builder = new DatabaseBuilder();
+        bool canConnect = valid.connectSQL();
+
+        if (canConnect)
+        {
+            DataSet dataBase = builder.buildDatabase();
+        }
 
         string ipAddress = valid.readAppSettings("IpAddr");
         string port = valid.readAppSettings("Port");
         string comProtocol = ipAddress + ":" + port;
 
-        if (ipAddress != "ERROR" && port != "ERROR")
+        if (ipAddress != "ERROR" && port != "ERROR" && canConnect)
         {
             Console.WriteLine("SERVER RUNNING ON:\nIP Address : " + ipAddress + 
                 "\nPort : " + port + "\n");
@@ -32,6 +49,16 @@ internal class Program
         }
     } //END OF MAIN
 
+    /*
+    * METHOD	: WhatToDo
+    * DESCRIPTION	:
+    * Handles receiving the client information and then does the requested command.
+    * PARAMETERS	:
+    * TcpClient client : The client connection
+    * string comProtocol : The start of the communication protocol to return to the client
+    * RETURNS	:
+    * None
+    */
     private static async Task WhatToDo(TcpClient client, string comProtocol)
     {
         Validation valid = new Validation();
@@ -49,37 +76,21 @@ internal class Program
 
         runCommand = valid.validCommand(message);
 
-        if (runCommand)
+        if (!runCommand)
         {
-            response += ":SERVER:RECEIVED";
+            response += ":SERVER:ERROR";
         }
         else
         {
-            response += ":SERVER:ERROR";
+            //DO WHAT NEEDS TO BE DONE.
         }
 
         responseByte = Encoding.UTF8.GetBytes(response);
 
         await stream.WriteAsync(responseByte, 0, responseByte.Length);
-
+        
         client.Close();
-
-        if (runCommand)
-        {
-            //DO WHAT WAS ASKED
-        }
     }
 
 
 }
-/*
- * Psedo woodo
- * 
- * Load data into classes from db
- * 
- * listen for clients
- * parse client info
- * 
- * respond appropriately
- * 
- */

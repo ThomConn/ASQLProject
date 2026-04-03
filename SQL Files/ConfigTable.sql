@@ -6,7 +6,7 @@ WorkstationID INT PRIMARY KEY,
 WorkHours INT NOT NULL,
 WorkMinutes INT NOT NULL,
 EmployeeType varchar(255) NOT NULL,
-CONSTRAINT chk_EmpType CHECK (EmployeeType IN ('Rookie' , 'Normal' , 'Super')),
+CONSTRAINT chk_EmpType2 CHECK (EmployeeType IN ('Rookie' , 'Normal' , 'Super')),
 HarnessQuant INT DEFAULT 55
 CONSTRAINT chk_HarCheck CHECK (HarnessQuant > 5),
 ReflectorQuant INT DEFAULT 35

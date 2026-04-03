@@ -23,15 +23,18 @@ internal class Program
         Validation valid = new Validation();
         DatabaseBuilder builder = new DatabaseBuilder();
         bool canConnect = valid.connectSQL();
+        DataSet dataBase = new DataSet();
 
         if (canConnect)
         {
-            DataSet dataBase = builder.buildDatabase();
+            dataBase = builder.buildDatabase();
+            builder.updateTables(dataBase);
         }
 
         string ipAddress = valid.readAppSettings("IpAddr");
         string port = valid.readAppSettings("Port");
-        string comProtocol = ipAddress + ":" + port;
+        string comProtocol = ipAddress + ":" + port + ":SERVER";
+
 
         if (ipAddress != "ERROR" && port != "ERROR" && canConnect)
         {
@@ -44,7 +47,7 @@ internal class Program
             while (true)
             {
                 TcpClient client = await listener.AcceptTcpClientAsync();
-                Task task = WhatToDo(client, comProtocol);
+                Task task = WhatToDo(client, comProtocol, dataBase);
             }
         }
     } //END OF MAIN
@@ -59,9 +62,10 @@ internal class Program
     * RETURNS	:
     * None
     */
-    private static async Task WhatToDo(TcpClient client, string comProtocol)
+    private static async Task WhatToDo(TcpClient client, string comProtocol, DataSet data)
     {
         Validation valid = new Validation();
+        Commands commands = new Commands();
         bool runCommand = true;
         string response = comProtocol;
         byte[] responseByte;
@@ -78,11 +82,11 @@ internal class Program
 
         if (!runCommand)
         {
-            response += ":SERVER:ERROR";
+            response += ":ERROR";
         }
         else
         {
-            //DO WHAT NEEDS TO BE DONE.
+            response += commands.whatToDo(data, message);
         }
 
         responseByte = Encoding.UTF8.GetBytes(response);

@@ -18,7 +18,7 @@ namespace AsyncTCPClient
 
             // Convert the output stream to a byte array so TCP/IP
             //   can use it
-            string message = "127.0.0.1:14999:TEST:BINGUS";
+            string message = "127.0.0.1:14999:WORKSTATION:GETINFO|1";
             byte[] data = Encoding.UTF8.GetBytes(message);
 
             await stream.WriteAsync(data, 0, data.Length);

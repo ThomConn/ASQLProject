@@ -69,7 +69,7 @@ namespace Configuration_Tool
             dbBox.Name = "dbBox";
             dbBox.Size = new Size(276, 31);
             dbBox.TabIndex = 6;
-            dbBox.Text = "Northwind";
+            dbBox.Text = "FogLampAssemblyCT";
             // 
             // label3
             // 

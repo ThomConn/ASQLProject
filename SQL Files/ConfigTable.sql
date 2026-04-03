@@ -15,8 +15,8 @@ HousingQuant INT DEFAULT 24
 CONSTRAINT chk_HouCheck CHECK (HousingQuant > 5),
 LensQuant INT DEFAULT 40
 CONSTRAINT chk_LenCheck CHECK (LensQuant > 5),
-BulbQuant INT DEFAULT 50
+BulbQuant INT DEFAULT 60
 CONSTRAINT chk_BulCheck CHECK (BulbQuant > 5),
-BezelQuant INT DEFAULT 7
+BezelQuant INT DEFAULT 75
 CONSTRAINT chk_BezCheck CHECK (BezelQuant > 5),
 );

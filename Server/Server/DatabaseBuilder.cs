@@ -11,6 +11,7 @@ using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Server
 {
@@ -81,6 +82,74 @@ namespace Server
         }
 
 
+        internal void updateTables(DataSet dataBase)
+        {
+            makeEmployees(dataBase);
+            makeBins(dataBase);
+            fillWorkstation(dataBase);
+        }
+
+
+
+        internal void makeEmployees(DataSet data)
+        {
+            int employeeID = data.Tables["Employees"].Rows.Count;
+            DataTable bufferEmp = new DataTable("bufferEmp");
+            bufferEmp.Columns.Add("WorkstationID");
+            bufferEmp.Columns.Add("EmployeeID");
+            employeeID++;
+            
+            foreach (DataRow row in data.Tables["ConfigTable"].Rows)
+            {
+                data.Tables["Employees"].Rows.Add(employeeID, row.ItemArray[3],"Bot",employeeID.ToString());
+                bufferEmp.Rows.Add(row.ItemArray[0], employeeID);
+                employeeID++;
+            }
+            data.Tables.Add(bufferEmp);
+        }
+
+        internal void makeBins(DataSet data)
+        {
+            int binID = data.Tables["Bins"].Rows.Count;
+            binID++;
+            DataTable bufferBins = new DataTable("bufferBins");
+            bufferBins.Columns.Add("WorkstationID");
+            bufferBins.Columns.Add("BinID");
+            
+            foreach (DataRow configRow in data.Tables["ConfigTable"].Rows)
+            {
+                foreach (DataRow partsRow in data.Tables["Parts"].Rows)
+                {
+                    data.Tables["Bins"].Rows.Add(binID, partsRow.ItemArray[0], partsRow.ItemArray[2]);
+                    bufferBins.Rows.Add(configRow.ItemArray[0], binID);
+                    binID++;
+                }
+            }
+            data.Tables.Add(bufferBins);
+        }
+
+        internal void fillWorkstation(DataSet data)
+        {
+            string[] rowNew = new string[8];
+            int rowI = 2;
+
+            foreach (DataRow empRow in data.Tables["bufferEmp"].Rows)
+            {
+                rowNew[0] = empRow.ItemArray[0].ToString();
+                rowNew[1] = empRow.ItemArray[1].ToString();
+
+                foreach (DataRow binRow in data.Tables["bufferBins"].Rows)
+                {
+                    if (binRow.ItemArray[0].ToString() == rowNew[0])
+                    {
+                        rowNew[rowI++] = binRow.ItemArray[1].ToString();
+                    }
+                }
+                rowI = 2;
+                data.Tables["Workstation"].Rows.Add(rowNew);
+            }
+
+        }
 
        
     }

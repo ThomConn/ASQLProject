@@ -30,7 +30,8 @@ CREATE TABLE Bins
 (
 BinID INT PRIMARY KEY,
 PartID INT FOREIGN KEY
-REFERENCES "Parts" ("PartID")
+REFERENCES "Parts" ("PartID"),
+Quantity INT
 );
 
 CREATE TABLE Employees
@@ -58,5 +59,7 @@ REFERENCES "Bins" ("BinID"),
 BulbBinID INT UNIQUE FOREIGN KEY
 REFERENCES "Bins" ("BinID"),
 BezelBinID INT UNIQUE FOREIGN KEY
-REFERENCES "Bins" ("BinID")
+REFERENCES "Bins" ("BinID"),
+OrdersComplete INT ,
+OrdersFailed INT
 );

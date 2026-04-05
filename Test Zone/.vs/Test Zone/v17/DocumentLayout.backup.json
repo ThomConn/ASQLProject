@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Test Zone\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{505B3387-A427-4E08-87A8-446A443FA22B}|Test Zone\\Test Zone.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\test zone\\test zone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{505B3387-A427-4E08-87A8-446A443FA22B}|Test Zone\\Test Zone.csproj|solutionrelative:test zone\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Test Zone\\Test Zone\\Program.cs",
+              "RelativeDocumentMoniker": "Test Zone\\Program.cs",
+              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Test Zone\\Test Zone\\Program.cs*",
+              "RelativeToolTip": "Test Zone\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T21:01:57.869Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

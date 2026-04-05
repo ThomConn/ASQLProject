@@ -130,7 +130,7 @@ namespace Server
 
         internal void fillWorkstation(DataSet data)
         {
-            string[] rowNew = new string[8];
+            string[] rowNew = new string[10];
             int rowI = 2;
 
             foreach (DataRow empRow in data.Tables["bufferEmp"].Rows)
@@ -145,6 +145,9 @@ namespace Server
                         rowNew[rowI++] = binRow.ItemArray[1].ToString();
                     }
                 }
+                //Fills in order completed and orders failed
+                rowNew[rowI++] = "0";
+                rowNew[rowI++] = "0";
                 rowI = 2;
                 data.Tables["Workstation"].Rows.Add(rowNew);
             }

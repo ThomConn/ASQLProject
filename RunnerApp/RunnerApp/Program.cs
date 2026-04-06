@@ -35,7 +35,7 @@ public class Example
         while (true)
         {
             TcpClient client = await listener.AcceptTcpClientAsync();
-            //TASK To do.
+            getBinId(client, runnerInfo);
         }
 
         checkTimer.Stop();
@@ -57,7 +57,7 @@ public class Example
     {
         TcpClient client = new TcpClient();
         await client.ConnectAsync(serverIp, int.Parse(serverPort));
-        string connectionMessage = runnerInfo + ":RUNNER:INFO";
+        string connectionMessage = runnerInfo + ":RUNNER:INFO|";
 
         using NetworkStream stream = client.GetStream();
 
@@ -105,11 +105,11 @@ public class Example
 
         string[] parseMessage = message.Split(":");
 
-        if (parseMessage[2] == "SERVER")
+        if (parseMessage[2].ToUpper() == "SERVER")
         {
             string[] parseData = parseMessage[3].Split("|");
 
-            if (parseData[0] == "REFILL")
+            if (parseData[0].ToUpper() == "REFILL")
             {
                 Storage.binId.Add(parseData[1]);
             }

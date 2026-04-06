@@ -27,8 +27,8 @@ internal class Program
 
         if (canConnect)
         {
-            dataBase = builder.buildDatabase();
-            builder.updateTables(dataBase);
+            FillSql fill = new FillSql();
+            dataBase = fill.fillAll();
         }
 
         string ipAddress = valid.readAppSettings("IpAddr");

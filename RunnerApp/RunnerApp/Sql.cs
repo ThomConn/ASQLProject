@@ -38,15 +38,17 @@ namespace RunnerApp
                 {
                     foreach (string bin in Storage.binId) 
                     {
-                        getRefill = new SqlCommand("SELECT RefillAmount FROM Parts Inner Join Bins ON Bins.BinID = Parts.PartID WHERE Bins.BinID = " + bin + ";");
+                        getRefill = new SqlCommand("SELECT RefillAmount FROM Parts Inner Join Bins ON Bins.PartID = Parts.PartID WHERE Bins.BinID = " + bin + ";",connection,transaction);
 
                         SqlDataReader reader = getRefill.ExecuteReader();
-                        refill = reader.GetString(0);
+                        reader.Read();
+                        refill = reader.GetInt32(0).ToString();
                         reader.Close();
 
-                        getQuant = new SqlCommand("SELECT Quantity FROM Bins WHERE BinID = " + bin + ";");
+                        getQuant = new SqlCommand("SELECT Quantity FROM Bins WHERE BinID = " + bin + ";",connection,transaction);
                         reader = getQuant.ExecuteReader();
-                        quant = reader.GetString(0);
+                        reader.Read();
+                        quant = reader.GetInt32(0).ToString();
                         reader.Close();
 
                         total = Int32.Parse(refill) + Int32.Parse(quant);

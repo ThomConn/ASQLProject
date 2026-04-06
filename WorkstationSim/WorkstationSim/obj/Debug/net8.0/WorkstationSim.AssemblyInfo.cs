@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WorkstationSim")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7e9c84c0c400f2ce1c5da313cd9a77237ff2770a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d727a66400f60e7fc4e6cd34768acdf05d1c7e43")]
 [assembly: System.Reflection.AssemblyProductAttribute("WorkstationSim")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WorkstationSim")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

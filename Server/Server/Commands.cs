@@ -4,13 +4,15 @@
 * PROGRAMMER 	: Connar Thompson
 * FIRST VERSION : 2026-04-02
 */
+using Microsoft.Data.SqlClient;
 using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Linq;
+using System.Net.Sockets;
 using System.Text;
 using System.Threading.Tasks;
-using Microsoft.Data.SqlClient;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Server
 {
@@ -119,31 +121,77 @@ namespace Server
             int numberBuffer = 0;
             string[] parseMessage = message.Split(':');
             string response = "";
+            string[] parseCommand;
 
             //ADD VAKIDATION FOR WHOS ASKING
 
-            if (parseMessage[2].ToUpper() == "WORKSTATION")
+            switch (parseMessage[2].ToUpper())
             {
-                string[] parseCommand = parseMessage[3].Split("|");
+                case ("WORKSTATION"):
+                    parseCommand = parseMessage[3].Split("|");
 
-                switch (parseCommand[0])
-                {
-                    case ("GETINFO"):
-                        Int32.TryParse(parseCommand[1], out numberBuffer);
-                        response = sendDataWorkstation(data, numberBuffer.ToString());
-                        break;
-                    default:
-                        break;
-                }
+                    switch (parseCommand[0].ToUpper())
+                    {
+                        case ("GETINFO"):
+                            Int32.TryParse(parseCommand[1], out numberBuffer);
+                            response = sendDataWorkstation(data, numberBuffer.ToString());
+                            break;
+                        case ("REFILL"):
+                            int.TryParse(parseCommand[1], out numberBuffer);
+                            sendRefillInfo(numberBuffer);
+                            break;
+                        default:
+                            break;
+                    }
+                    break;//END OF WORKSTATION
+                case ("RUNNER"):
+                    parseCommand = parseMessage[3].Split("|");
 
-
-               
+                    switch (parseCommand[0].ToUpper())
+                    {
+                        case ("INFO"):
+                            Storage.runnerIP = parseMessage[0];
+                            Storage.runnerPort = parseMessage[1];
+                            break;
+                        default:
+                            break;
+                    }
+                    break;//END OF RUNNER
+                default:
+                    break;//END OF DEFAULT
             }
-
-
             return response;
         }
 
+
+
+        private static async Task sendRefillInfo(int BinID)
+        {
+            if (Storage.runnerIP != "" && Storage.runnerPort != "")
+            {
+                Validation valid = new Validation();
+                string ipAddress = valid.readAppSettings("IpAddr");
+                string port = valid.readAppSettings("Port");
+
+                TcpClient client = new TcpClient();
+                await client.ConnectAsync(Storage.runnerIP, int.Parse(Storage.runnerPort));
+
+                string connectionMessage = ipAddress + ":" + port + ":SERVER:REFILL|"+ BinID.ToString();
+
+                using NetworkStream stream = client.GetStream();
+
+                byte[] message = Encoding.UTF8.GetBytes(connectionMessage);
+
+                await stream.WriteAsync(message, 0, message.Length);
+
+                byte[] buffer = new byte[1024];
+                int bufferRead = await stream.ReadAsync(buffer, 0, buffer.Length);
+                //The message that was sent back.
+                string response = Encoding.UTF8.GetString(buffer);
+
+
+            }
+        }
 
 
     }

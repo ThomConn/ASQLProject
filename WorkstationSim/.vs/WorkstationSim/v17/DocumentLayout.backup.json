@@ -46,8 +46,7 @@
               "RelativeToolTip": "WorkstationSim\\Storage.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T14:12:26.284Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T14:12:26.284Z"
             },
             {
               "$type": "Document",
@@ -59,8 +58,7 @@
               "RelativeToolTip": "WorkstationSim\\SqlClass.cs",
               "ViewState": "AgIAAMkBAAAAAAAAAAAuwNIBAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T14:12:05.968Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T14:12:05.968Z"
             },
             {
               "$type": "Document",
@@ -85,8 +83,7 @@
               "RelativeToolTip": "WorkstationSim\\Program.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAQwBEAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T04:50:48.233Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-03T04:50:48.233Z"
             },
             {
               "$type": "Document",
@@ -98,8 +95,7 @@
               "RelativeToolTip": "WorkstationSim\\UserInterface.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAmwBYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T13:07:02.563Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-03T13:07:02.563Z"
             },
             {
               "$type": "Document",
@@ -111,8 +107,7 @@
               "RelativeToolTip": "WorkstationSim\\Validation.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAQwBQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T04:58:23.395Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-03T04:58:23.395Z"
             }
           ]
         }

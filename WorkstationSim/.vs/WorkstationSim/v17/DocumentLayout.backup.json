@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\sqlclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\sqlclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\sqlclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\sqlclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|solutionrelative:workstationsim\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2BAABD4-E03B-40D3-B86A-5AD2C5BEC160}|WorkstationSim\\WorkstationSim.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\workstationsim\\workstationsim\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,61 +38,74 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\App.config",
+              "RelativeDocumentMoniker": "WorkstationSim\\App.config",
+              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\App.config",
+              "RelativeToolTip": "WorkstationSim\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-17T22:06:43.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Storage.cs",
               "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Storage.cs",
               "RelativeDocumentMoniker": "WorkstationSim\\Storage.cs",
               "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Storage.cs",
               "RelativeToolTip": "WorkstationSim\\Storage.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T14:12:26.284Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T14:12:26.284Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "SqlClass.cs",
               "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\SqlClass.cs",
               "RelativeDocumentMoniker": "WorkstationSim\\SqlClass.cs",
               "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\SqlClass.cs",
               "RelativeToolTip": "WorkstationSim\\SqlClass.cs",
-              "ViewState": "AgIAAMkBAAAAAAAAAAAuwNIBAAAwAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T14:12:05.968Z"
+              "WhenOpened": "2026-04-05T14:12:05.968Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Commands.cs",
               "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Commands.cs",
               "RelativeDocumentMoniker": "WorkstationSim\\Commands.cs",
               "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Commands.cs",
               "RelativeToolTip": "WorkstationSim\\Commands.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T00:38:27.752Z"
+              "WhenOpened": "2026-04-06T00:38:27.752Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Program.cs",
               "RelativeDocumentMoniker": "WorkstationSim\\Program.cs",
               "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Program.cs",
               "RelativeToolTip": "WorkstationSim\\Program.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAQwCAAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwEIAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-03T04:50:48.233Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "UserInterface.cs",
               "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\UserInterface.cs",
               "RelativeDocumentMoniker": "WorkstationSim\\UserInterface.cs",
@@ -100,7 +117,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Validation.cs",
               "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\WorkstationSim\\WorkstationSim\\Validation.cs",
               "RelativeDocumentMoniker": "WorkstationSim\\Validation.cs",

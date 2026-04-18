@@ -30,8 +30,8 @@
         {
             this.workstationIDBox = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.button2 = new System.Windows.Forms.Button();
-            this.label3 = new System.Windows.Forms.Label();
+            this.connectButton = new System.Windows.Forms.Button();
+            this.workstationNumLabel = new System.Windows.Forms.Label();
             this.HarnessBar = new System.Windows.Forms.ProgressBar();
             this.ReflectorBar = new System.Windows.Forms.ProgressBar();
             this.HousingBar = new System.Windows.Forms.ProgressBar();
@@ -76,23 +76,24 @@
             this.label2.TabIndex = 4;
             this.label2.Text = "Workstation ID";
             // 
-            // button2
+            // connectButton
             // 
-            this.button2.Location = new System.Drawing.Point(306, 13);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(275, 39);
-            this.button2.TabIndex = 5;
-            this.button2.Text = "CONNECT TO WORKSTATION";
-            this.button2.UseVisualStyleBackColor = true;
+            this.connectButton.Location = new System.Drawing.Point(306, 13);
+            this.connectButton.Name = "connectButton";
+            this.connectButton.Size = new System.Drawing.Size(275, 39);
+            this.connectButton.TabIndex = 5;
+            this.connectButton.Text = "CONNECT TO WORKSTATION";
+            this.connectButton.UseVisualStyleBackColor = true;
+            this.connectButton.Click += new System.EventHandler(this.connectButton_Click);
             // 
-            // label3
+            // workstationNumLabel
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(205, 98);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(147, 20);
-            this.label3.TabIndex = 6;
-            this.label3.Text = "WORKSTATION : #";
+            this.workstationNumLabel.AutoSize = true;
+            this.workstationNumLabel.Location = new System.Drawing.Point(205, 98);
+            this.workstationNumLabel.Name = "workstationNumLabel";
+            this.workstationNumLabel.Size = new System.Drawing.Size(147, 20);
+            this.workstationNumLabel.TabIndex = 6;
+            this.workstationNumLabel.Text = "WORKSTATION : #";
             // 
             // HarnessBar
             // 
@@ -344,8 +345,8 @@
             this.Controls.Add(this.HousingBar);
             this.Controls.Add(this.ReflectorBar);
             this.Controls.Add(this.HarnessBar);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.button2);
+            this.Controls.Add(this.workstationNumLabel);
+            this.Controls.Add(this.connectButton);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.workstationIDBox);
             this.Name = "Form1";
@@ -358,8 +359,8 @@
         #endregion
         private System.Windows.Forms.ComboBox workstationIDBox;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Button connectButton;
+        private System.Windows.Forms.Label workstationNumLabel;
         private System.Windows.Forms.ProgressBar HarnessBar;
         private System.Windows.Forms.ProgressBar ReflectorBar;
         private System.Windows.Forms.ProgressBar HousingBar;

@@ -50,8 +50,7 @@
               "RelativeToolTip": "Server\\Storage.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T20:25:39.983Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T20:25:39.983Z"
             },
             {
               "$type": "Document",
@@ -61,7 +60,7 @@
               "RelativeDocumentMoniker": "Server\\Commands.cs",
               "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Commands.cs",
               "RelativeToolTip": "Server\\Commands.cs",
-              "ViewState": "AgIAAHIAAAAAAAAAAAAQwH4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-03T19:24:58.425Z",
               "EditorCaption": ""
@@ -76,8 +75,7 @@
               "RelativeToolTip": "Server\\FillSql.cs",
               "ViewState": "AgIAAJoAAAAAAAAAAAA5wKkAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T16:04:16.07Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-05T16:04:16.07Z"
             },
             {
               "$type": "Document",
@@ -101,8 +99,7 @@
               "RelativeToolTip": "Server\\Program.cs",
               "ViewState": "AgIAACgAAAAAAAAAAAAYwDEAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T14:14:09.388Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-02T14:14:09.388Z"
             },
             {
               "$type": "Document",
@@ -126,8 +123,7 @@
               "RelativeToolTip": "Server\\Validation.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAQwBkAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T05:02:44.327Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-03T05:02:44.327Z"
             }
           ]
         }

@@ -19,6 +19,7 @@ namespace Workstation_Andon
         public static int BulbID;
         public static int BezelID;
 
+        public static bool runPopulate = false;
 
     }
 }

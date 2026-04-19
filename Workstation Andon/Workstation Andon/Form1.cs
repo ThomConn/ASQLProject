@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: Form1.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 202Y-04-18
+*/
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -11,9 +17,23 @@ using System.Windows.Forms;
 
 namespace Workstation_Andon
 {
+    /*
+    * NAME		: Form1
+    * Purpose 	: To display a workstations information.
+    */
     public partial class Form1 : Form
     {
         private static System.Timers.Timer checkTimer;
+
+        /*
+        * METHOD	: Form1
+        * DESCRIPTION	:
+        * Initializes the form.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         public Form1()
         {
             InitializeComponent();
@@ -21,6 +41,16 @@ namespace Workstation_Andon
             getMaxProgress();
         }
 
+        /*
+        * METHOD	: FillBox
+        * DESCRIPTION	:
+        * Fills out the combo box workstationIDBox with the array of workstation
+        * Id's that were retrieved.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void FillBox()
         {
             SqlClass sql = new SqlClass();
@@ -32,6 +62,15 @@ namespace Workstation_Andon
             }
         }
 
+        /*
+        * METHOD	: getMaxProgress
+        * DESCRIPTION	:
+        * Sets the maximum amount for each of the progress bars based on the max size of the bins.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         private void getMaxProgress()
         {
             SqlClass sql = new SqlClass();
@@ -73,6 +112,16 @@ namespace Workstation_Andon
             }
         } //END OF GET MAX PROGRESS
 
+        /*
+        * METHOD	: connectButton_Click
+        * DESCRIPTION	:
+        * When the connect button is clicked if there is a valid workstation it will
+        * disable the ability to choose one and set up the form to display the information properly.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         private void connectButton_Click(object sender, EventArgs e)
         {
             
@@ -99,6 +148,16 @@ namespace Workstation_Andon
             }
         }//END OF CONNECTION BUTTON CLICK
 
+        /*
+        * METHOD	: populateBars
+        * DESCRIPTION	:
+        * Sets the progress bars to reflect the current quantity in the bins.
+        * Will also turn on the refill light if it drops below 6.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         private void populateBars()
         {
             SqlClass sql = new SqlClass();
@@ -204,6 +263,17 @@ namespace Workstation_Andon
 
         }// END OF POPULATE BARS
 
+        /*
+        * METHOD	: SetTimer
+        * DESCRIPTION	:
+        * Sets up a timer to refresh the display with new information.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        * Timer Info gotten from:
+        * https://learn.microsoft.com/en-us/dotnet/api/system.timers.timer?view=net-10.0
+        */
         private void SetTimer()
         {
             // Create a timer with a one second interval.
@@ -215,17 +285,18 @@ namespace Workstation_Andon
             checkTimer.SynchronizingObject = this;
         }
 
+        /*
+        * METHOD	: OnTimedEvent
+        * DESCRIPTION	:
+        * This is called when the timer is set off
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         private void OnTimedEvent(object source, ElapsedEventArgs e)
         {
             populateBars();
         }
-
-
     }
 }
-
-
-//Every Timer
-//-Check on the current amount of each bin
-// -Update the progress bars
-// -If below 5 trigger the refill light

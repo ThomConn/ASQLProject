@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: sqlClass.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -8,8 +14,22 @@ using System.Configuration;
 
 namespace Assembly_Line_Kanban
 {
+    /*
+    * NAME		: sqlClass
+    * Purpose 	: To store the methods that interact with the sql database.
+    */
     internal class sqlClass
     {
+        /*
+        * METHOD	: getData
+        * DESCRIPTION	:
+        * Gets WorkstationID, complete and failed orders for each workstation and loads them into 
+        * the storage datatable.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void getData()
         {
             string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
@@ -36,6 +56,15 @@ namespace Assembly_Line_Kanban
             }
         }//END OF getDATA
 
+        /*
+        * METHOD	: getComplete
+        * DESCRIPTION	:
+        * Gets the sum of all completed orders from the sql database
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void getComplete()
         {
             string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
@@ -66,7 +95,15 @@ namespace Assembly_Line_Kanban
             }
         }// END OF GET COMPLETE
 
-
+        /*
+        * METHOD	: getFailed
+        * DESCRIPTION	:
+        * Gets the sum of all failed orders from the sql database
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void getFailed()
         {
             string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
@@ -95,10 +132,6 @@ namespace Assembly_Line_Kanban
             {
 
             }
-
-
         }//END OF GET FAILED
-
-
     }
 }

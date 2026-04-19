@@ -31,8 +31,5 @@ namespace Server
         {
             Console.WriteLine("ERROR : " + message + "\n");
         }
-
-
-
     }
 }

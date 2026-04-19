@@ -81,7 +81,15 @@ namespace Server
             return dataSet;
         }
 
-
+        /*
+        * METHOD	: updateTables
+        * DESCRIPTION	:
+        * Updates the local tables.
+        * PARAMETERS	:
+        * Dataset dataBase : The database you want updated.
+        * RETURNS	:
+        * None
+        */
         internal void updateTables(DataSet dataBase)
         {
             makeEmployees(dataBase);
@@ -89,8 +97,16 @@ namespace Server
             fillWorkstation(dataBase);
         }
 
-
-
+        /*
+        * METHOD	: makeEmployees
+        * DESCRIPTION	:
+        * Creates a local EmployeeTable from the config Table information
+        * PARAMETERS	:
+        * DataSet data : The dataset that contains the config table and will contain the 
+        * employee table.
+        * RETURNS	:
+        * None
+        */
         internal void makeEmployees(DataSet data)
         {
             int employeeID = data.Tables["Employees"].Rows.Count;
@@ -108,6 +124,16 @@ namespace Server
             data.Tables.Add(bufferEmp);
         }
 
+        /*
+        * METHOD	: makeBins
+        * DESCRIPTION	:
+        * Creates a local BinTable from the config Table information
+        * PARAMETERS	:
+        * DataSet data : The dataset that contains the config table and will contain the 
+        * bin table.
+        * RETURNS	:
+        * None
+        */
         internal void makeBins(DataSet data)
         {
             int binID = data.Tables["Bins"].Rows.Count;
@@ -127,7 +153,16 @@ namespace Server
             }
             data.Tables.Add(bufferBins);
         }
-
+        /*
+        * METHOD	: fillWorkstation
+        * DESCRIPTION	:
+        * Creates a local WorkstationTable from the config Table information
+        * PARAMETERS	:
+        * DataSet data : The dataset that contains the config table and will contain the 
+        * workstation table.
+        * RETURNS	:
+        * None
+        */
         internal void fillWorkstation(DataSet data)
         {
             string[] rowNew = new string[10];
@@ -153,7 +188,5 @@ namespace Server
             }
 
         }
-
-       
     }
 }

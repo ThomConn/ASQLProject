@@ -5,30 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\validation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\fillsql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\fillsql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\databasebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\databasebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\server\\server\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AAEFEC7-118A-4D1C-9948-2624A9F09593}|Server\\Server.csproj|solutionrelative:server\\userinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,20 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Storage.cs",
-              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Storage.cs",
-              "RelativeDocumentMoniker": "Server\\Storage.cs",
-              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Storage.cs",
-              "RelativeToolTip": "Server\\Storage.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T20:25:39.983Z"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -60,70 +24,10 @@
               "RelativeDocumentMoniker": "Server\\Commands.cs",
               "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Commands.cs",
               "RelativeToolTip": "Server\\Commands.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAcwLwAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T19:24:58.425Z",
+              "WhenOpened": "2026-04-19T16:32:02.21Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FillSql.cs",
-              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\FillSql.cs",
-              "RelativeDocumentMoniker": "Server\\FillSql.cs",
-              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\FillSql.cs",
-              "RelativeToolTip": "Server\\FillSql.cs",
-              "ViewState": "AgIAAJoAAAAAAAAAAAA5wKkAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-05T16:04:16.07Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DatabaseBuilder.cs",
-              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\DatabaseBuilder.cs",
-              "RelativeDocumentMoniker": "Server\\DatabaseBuilder.cs",
-              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\DatabaseBuilder.cs",
-              "RelativeToolTip": "Server\\DatabaseBuilder.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAQwEIAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T16:28:34.054Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Program.cs",
-              "RelativeDocumentMoniker": "Server\\Program.cs",
-              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Program.cs",
-              "RelativeToolTip": "Server\\Program.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAYwDEAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-02T14:14:09.388Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "UserInterface.cs",
-              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\UserInterface.cs",
-              "RelativeDocumentMoniker": "Server\\UserInterface.cs",
-              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\UserInterface.cs",
-              "RelativeToolTip": "Server\\UserInterface.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAAwCAAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T13:06:42.627Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Validation.cs",
-              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Validation.cs",
-              "RelativeDocumentMoniker": "Server\\Validation.cs",
-              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Server\\Server\\Validation.cs",
-              "RelativeToolTip": "Server\\Validation.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAQwBkAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T05:02:44.327Z"
             }
           ]
         }

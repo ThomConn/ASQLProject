@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: SqlClass.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System;
 using System.Collections.Generic;
 using System.Configuration;
 using System.Data;
@@ -10,9 +16,21 @@ using Microsoft.Data.SqlClient;
 
 namespace WorkstationSim
 {
+    /*
+    * NAME		: SqlClass
+    * Purpose 	: Stores all the methods for communicating with the sql server.
+    */
     internal class SqlClass
     {
-
+        /*
+        * METHOD	: getStorageInfo
+        * DESCRIPTION	:
+        * Gets the information to run the workstation Simulation
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void getStorageInfo()
         {
             string getInfo = "SELECT * FROM Workstation WHERE WorkstationID = " + Storage.workstationID.ToString() + ";";
@@ -103,7 +121,15 @@ namespace WorkstationSim
 
         }//END OF GET STORAGE INFO
 
-
+        /*
+        * METHOD	: checkBuild
+        * DESCRIPTION	:
+        * The sim logic for if something has been built.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void checkBuild()
         {
             bool passTest = true;
@@ -138,8 +164,15 @@ namespace WorkstationSim
             }
         }//END OF CHEKC BUILD
 
-
-
+        /*
+        * METHOD	: chcekBinQuantity
+        * DESCRIPTION	:
+        * Gets the amount of parts in each bin currently.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * Bool : True if works and false if doesn't.
+        */
         internal bool checkBinQuantity()
         {
             string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
@@ -183,7 +216,15 @@ namespace WorkstationSim
             return result;
         }//END OF ...
 
-
+        /*
+        * METHOD	: removeOne
+        * DESCRIPTION	:
+        * Removes 1 part from each bins quantity.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * Bool : True if okay, false if failed.
+        */
         internal bool removeOne()
         {
             bool result = true;
@@ -259,7 +300,16 @@ namespace WorkstationSim
             return result;
         }//END OF removeOne
 
-
+        /*
+        * METHOD	: updateOrders
+        * DESCRIPTION	:
+        * Runs the formula to see if the lamp was built correctly and then updates the workstation
+        * on the sql server with if it was a success or fail.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal void updateOrders()
         {
             Random rand = new Random();
@@ -328,6 +378,15 @@ namespace WorkstationSim
             }
         }//END OF updateOrders
 
+        /*
+        * METHOD	: needRefills
+        * DESCRIPTION	:
+        * This handles the logic to check if it needs a refill or not.
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * None
+        */
         internal static async Task needRefills()
         {
             int iterator = 0;
@@ -493,7 +552,5 @@ namespace WorkstationSim
                 iterator++;
             }
         }
-
-
     }
 }

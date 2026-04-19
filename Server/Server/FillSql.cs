@@ -1,4 +1,10 @@
-﻿using Microsoft.Data.SqlClient;
+﻿/*
+* FILE 		: FillSql.cs
+* PROJECT 	: AdvancedSQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-02
+*/
+using Microsoft.Data.SqlClient;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -9,9 +15,23 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Server
 {
+    /*
+    * NAME		: FillSql
+    * Purpose 	: Gets all the information from the sql server that it needs to run.
+    */
     internal class FillSql
     {
-        Validation valid = new Validation();   
+        Validation valid = new Validation();
+
+        /*
+        * METHOD	: fillAll
+        * DESCRIPTION	:
+        * Gets the information from the sql database and saves it to a dataset
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * DataSet : The dataset with all the information needed.
+        */
         internal DataSet fillAll()
         {
             DatabaseBuilder builder = new DatabaseBuilder();
@@ -40,6 +60,15 @@ namespace Server
             return data;
         }
 
+        /*
+        * METHOD	: updateParts
+        * DESCRIPTION	:
+        * Updates the parts refill amount based on the config table.
+        * PARAMETERS	:
+        * DataSet data : The dataset that has the config table information on it.
+        * RETURNS	:
+        * bool : True if successfully updated and false if not.
+        */
         internal bool updateParts(DataSet data)
         {
             bool result = true;
@@ -74,7 +103,16 @@ namespace Server
             }
             return result;
         }
-        
+
+        /*
+        * METHOD	: updateBins
+        * DESCRIPTION	:
+        * Adds or updates the bins in the bin table to match the information given.
+        * PARAMETERS	:
+        * DataSet data: The dataset that contains the information for the config table.
+        * RETURNS	:
+        * bool : True if succesful and false if not.
+        */
         internal bool updateBins(DataSet data)
         {
 
@@ -152,6 +190,15 @@ namespace Server
             return result;
         }
 
+        /*
+        * METHOD	: updateEmployees
+        * DESCRIPTION	:
+        * Adds or updates the employees in the employee table to match the information given.
+        * PARAMETERS	:
+        * DataSet data: The dataset that contains the information for the config table.
+        * RETURNS	:
+        * bool : true if success false if failure.
+        */
         internal bool updateEmployees(DataSet data)
         {
             bool result = true;
@@ -221,8 +268,15 @@ namespace Server
             return result;
         }
 
-
-
+        /*
+        * METHOD	: updateWorkstations
+        * DESCRIPTION	:
+        * Updates the workstation table on the SQL server with the appropriate information
+        * PARAMETERS	:
+        * DataSet data : The dataset with the appropriate data to fill in the workstation table
+        * RETURNS	:
+        * bool : True if success or false if failure
+        */
         internal bool updateWorkstations(DataSet data)
         {
             bool result = true;
@@ -321,10 +375,5 @@ namespace Server
             }
             return result;
         }
-
-
-
-
-
     }//END OF CLASS
 }

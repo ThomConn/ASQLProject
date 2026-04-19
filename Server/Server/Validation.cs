@@ -19,7 +19,7 @@ namespace Server
 {
     /*
     * NAME		: Validation
-    * Purpose 	: Handels all the validation to make sure things are correct.
+    * Purpose 	: Handles all the validation to make sure things are correct.
     */
     internal class Validation
     {
@@ -155,7 +155,5 @@ namespace Server
 
             return result;
         }
-
-
     }
 }

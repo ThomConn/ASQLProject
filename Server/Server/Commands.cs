@@ -22,7 +22,16 @@ namespace Server
     */
     internal class Commands
     {
-        
+        /*
+        * METHOD	: sendDataWorkstation
+        * DESCRIPTION	:
+        * Sends the information to the workstation
+        * PARAMETERS	:
+        * DataSet data : The DataSet that holds the data to send.
+        * string workNum : The workstation Number
+        * RETURNS	:
+        * string : the message to send to the workstation
+        */
         internal string sendDataWorkstation(DataSet data, string workNum)
         {
             string messageProtocol = ":";
@@ -111,19 +120,26 @@ namespace Server
                 messageProtocol += msg + "|" ;
             }
 
-
             return messageProtocol;
         }//END OF SEND DATA WORKSTATION
 
-
+        /*
+        * METHOD	: whatToDo
+        * DESCRIPTION	:
+        * Parses the information being sent in and figures out what is being asked
+        * and then executes on it.
+        * PARAMETERS	:
+        * DataSet data : The data that will be passed to whatever is being asked to do.
+        * string message : The message of what is being asked.
+        * RETURNS	:
+        * string : a response message.
+        */
         internal string whatToDo(DataSet data, string message)
         {
             int numberBuffer = 0;
             string[] parseMessage = message.Split(':');
             string response = "";
             string[] parseCommand;
-
-            //ADD VAKIDATION FOR WHOS ASKING
 
             switch (parseMessage[2].ToUpper())
             {
@@ -163,8 +179,15 @@ namespace Server
             return response;
         }
 
-
-
+        /*
+        * METHOD	: sendRefillInfo
+        * DESCRIPTION	:
+        * Builds the message to send to the runner to tell it what bin to refill.
+        * PARAMETERS	:
+        * int BinID : The binID that needs refilling.
+        * RETURNS	:
+        * None
+        */
         private static async Task sendRefillInfo(int BinID)
         {
             if (Storage.runnerIP != "" && Storage.runnerPort != "")
@@ -188,20 +211,7 @@ namespace Server
                 int bufferRead = await stream.ReadAsync(buffer, 0, buffer.Length);
                 //The message that was sent back.
                 string response = Encoding.UTF8.GetString(buffer);
-
-
             }
         }
-
-
     }
 }
-/*
-* METHOD	:
-* DESCRIPTION	:
-*
-* PARAMETERS	:
-*
-* RETURNS	:
-*
-*/

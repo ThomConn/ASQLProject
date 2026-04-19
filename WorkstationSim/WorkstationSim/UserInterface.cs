@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: UserInterface.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -6,6 +12,10 @@ using System.Threading.Tasks;
 
 namespace WorkstationSim
 {
+    /*
+    * NAME		: UserInterface
+    * Purpose 	: To Display messages to the user.
+    */
     internal class UserInterface
     {
         /*
@@ -21,6 +31,5 @@ namespace WorkstationSim
         {
             Console.WriteLine("ERROR : " + message + "\n");
         }
-
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RunnerApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe3360921b2030d6bc9f9362555bde380c56d028")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+82e35dba2c14eeb6d5443448e4b63ed89151be82")]
 [assembly: System.Reflection.AssemblyProductAttribute("RunnerApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RunnerApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

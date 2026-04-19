@@ -1,10 +1,20 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿/*
+* FILE 		: Program.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System.ComponentModel.DataAnnotations;
 using System.Net;
 using System.Net.NetworkInformation;
 using System.Net.Sockets;
 using System.Timers;
 using WorkstationSim;
 
+/*
+* NAME		: Program
+* Purpose 	: The main logic of the program.
+*/
 internal class Program
 {
     private static System.Timers.Timer checkTimer;
@@ -51,6 +61,17 @@ internal class Program
 
     }//END OF MAIN
 
+    /*
+    * METHOD	: SetTimer
+    * DESCRIPTION	:
+    * Sets up a timer to check if a lamp has been built.
+    * PARAMETERS	:
+    * None
+    * RETURNS	:
+    * None
+    * Timer Info gotten from:
+    * https://learn.microsoft.com/en-us/dotnet/api/system.timers.timer?view=net-10.0
+    */
     private static void SetTimer()
     {
         // Create a timer with a one second interval.
@@ -61,31 +82,18 @@ internal class Program
         checkTimer.Enabled = true;
     }
 
+    /*
+    * METHOD	: OnTimedEvent
+    * DESCRIPTION	:
+    * This is called when the timer is set off
+    * PARAMETERS	:
+    * None
+    * RETURNS	:
+    * None
+    */
     private static void OnTimedEvent(object? source, ElapsedEventArgs e)
     {
         SqlClass sqlClass = new SqlClass();
         sqlClass.checkBuild();
     }
-
 }
-
-
-
-/*THINGS TO DO
- * 
- * -Set up SQL server connection
- * -Store info for workstation
- * -set up 1 second timer
- *  -set up total time in minutes (run time hours * 60 + run time minutes)
- *  -Every second run the finish lamp set up
- *   -time taken +60 every sec
- *   -establish build time (skill variance /100) + (1 if bad/ normal random)
- *   -while timetaken- buildtime > 0
- *    -remove build time from timetaken
- *    -run the order completed check (success/Fail)
- *    -Update the orders completed
- *    -Remove 1 from all the parts as refill
- *     -Check to see if a part is <=5
- *      -Send refill command
- * 
- */

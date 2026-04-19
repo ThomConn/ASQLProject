@@ -1,4 +1,10 @@
-﻿using Microsoft.Data.SqlClient;
+﻿/*
+* FILE 		: SqlClass.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 202Y-04-18
+*/
+using Microsoft.Data.SqlClient;
 using System;
 using System.Collections.Generic;
 using System.Configuration;
@@ -11,9 +17,23 @@ using System.Threading.Tasks;
 
 namespace Workstation_Andon
 {
+    /*
+    * NAME		: SqlClass
+    * Purpose 	: Stores the methods for communication with the sql server.
+    */
     internal class SqlClass
     {
 
+        /*
+        * METHOD	: gotWorkstations
+        * DESCRIPTION	:
+        * Gets all the workstationID's to populate the combo box for selecting what
+        * workstation
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * string [] : an array of strings that contain all the workstationID's
+        */
         internal string[] gotWorkstations()
         {
             string[] result;
@@ -68,7 +88,15 @@ namespace Workstation_Andon
             return result;
         } // END OF GOT WORKSTATIONS
 
-
+        /*
+        * METHOD	: maxAmount
+        * DESCRIPTION	:
+        * Gets the refill amount for the specific part
+        * PARAMETERS	:
+        * int partNum : the number of the part you are looking for.
+        * RETURNS	:
+        * int : the refill amount for the specified part
+        */
         internal int maxAmount(int partNum)
         {
             int result = 0;
@@ -99,11 +127,18 @@ namespace Workstation_Andon
             return result;
         }//END OF MAX AMOUNT
 
-
+        /*
+        * METHOD	: currentAmount
+        * DESCRIPTION	:
+        * Gets the current quantity from a bin.
+        * PARAMETERS	:
+        * int binID : the bin ID you want the quantity for.
+        * RETURNS	:
+        * int : the current quantity of the specified bin
+        */
         internal int currentAmount(int binID)
         {
             int result = 0;
-            //GET PART QUANTITY
 
             string getAmount = "SELECT Quantity FROM Bins WHERE BinID = " + binID + ";";
             string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
@@ -133,10 +168,17 @@ namespace Workstation_Andon
             return result;
         }//END OF GET CURRENT AMOUNT
 
+        /*
+        * METHOD	: getBinID
+        * DESCRIPTION	:
+        * Gets the bin ID's for each of the parts and stores them.
+        * PARAMETERS	:
+        * int workID : The workstation ID you want the bin #'s for.
+        * RETURNS	:
+        * None
+        */
         internal void getBinID(int workID)
         {
-            // GET THE BIN ID FOR EACH BIN IN WORKSTATION AND SAVE THEM.
-
             string workstationBin = "SELECT * FROM Workstation WHERE WorkstationID = " + workID + ";";
             string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
             string connectionString = "Data Source=" + SQLServerName + ";Initial Catalog=FogLampAssemblyCT;" +

@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: Commands.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Sockets;
@@ -8,8 +14,21 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace WorkstationSim
 {
+    /*
+    * NAME		: Commands
+    * Purpose 	: Stores the commands to send to other programs
+    */
     internal class Commands
     {
+        /*
+        * METHOD	: callRefill
+        * DESCRIPTION	:
+        * Sends the refill command for a specific Bin to the server to get it refilled.
+        * PARAMETERS	:
+        * int binID : The binID to send.
+        * RETURNS	:
+        * None
+        */
         internal static async Task callRefill(int binID)
         {
             Validation valid = new Validation();
@@ -21,7 +40,6 @@ namespace WorkstationSim
 
             string connectionMessage = workerIP + ":" + Storage.workstationPort + ":" +
                 "WORKSTATION:REFILL|" + binID.ToString() + "|";
-            //+ Storage.workstationID + "|" BETWEEN REFILL AND BIN ID
             using NetworkStream stream = client.GetStream();
 
             byte[] message = Encoding.UTF8.GetBytes(connectionMessage);

@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: Validation.cs
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Sockets;
@@ -8,11 +14,23 @@ using System.Configuration;
 
 namespace WorkstationSim
 {
+    /*
+    * NAME		: Validation
+    * Purpose 	: To store methods related to the validation of inputs.
+    */
     internal class Validation
     {
         UserInterface UI = new UserInterface();
 
-
+        /*
+        * METHOD	: randomPort
+        * DESCRIPTION	:
+        * Generates a randomPort for the workstation Simulation
+        * PARAMETERS	:
+        * None
+        * RETURNS	:
+        * string : The Port to use.
+        */
         internal string randomPort()
         {
             Random rng = new Random();

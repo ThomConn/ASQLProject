@@ -1,4 +1,10 @@
-﻿using System;
+﻿/*
+* FILE 		: 
+* PROJECT 	: Advanced SQL Project
+* PROGRAMMER 	: Connar Thompson
+* FIRST VERSION : 2026-04-19
+*/
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -6,6 +12,10 @@ using System.Threading.Tasks;
 
 namespace WorkstationSim
 {
+    /*
+    * NAME		: Storage
+    * Purpose 	: To store information regarding the workstation
+    */
     public static class Storage
     {
         public static int workstationPort;

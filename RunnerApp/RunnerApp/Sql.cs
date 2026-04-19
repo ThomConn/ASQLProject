@@ -71,17 +71,110 @@ namespace RunnerApp
             if (!error)
             {
                 Storage.binId.Clear();
+                UserInterface.resetScreen();
             }
             
         }//END OF REFILL BOX
 
 
+        internal string getPartID(string binID)
+        {
+            string result = "";
 
+            string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
+            string connectionString = "Data Source=" + SQLServerName + ";Initial Catalog=FogLampAssemblyCT;" +
+                "Integrated Security=True;Persist Security Info=False;Pooling=False;" +
+                "MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;Command Timeout=0";
+            SqlCommand getInfo;
 
+            string command = "SELECT PartID FROM Bins WHERE BinID = " + binID + ";";
 
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(connectionString))
+                {
+                    connection.Open();
+                    getInfo = new SqlCommand(command, connection);
+                    SqlDataReader reader = getInfo.ExecuteReader();
 
+                    reader.Read();
+                    result = reader.GetInt32(0).ToString();
 
+                    reader.Close();
+                }
+            }
+            catch
+            {
 
+            }
+            return result;
+        }//END OF GET PART ID
+
+        internal string getPartName(string partID)
+        {
+            string result = "";
+
+            string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
+            string connectionString = "Data Source=" + SQLServerName + ";Initial Catalog=FogLampAssemblyCT;" +
+                "Integrated Security=True;Persist Security Info=False;Pooling=False;" +
+                "MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;Command Timeout=0";
+            SqlCommand getInfo;
+
+            string command = "SELECT PartName FROM Parts WHERE PartID = " + partID + ";";
+
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(connectionString))
+                {
+                    connection.Open();
+                    getInfo = new SqlCommand(command, connection);
+                    SqlDataReader reader = getInfo.ExecuteReader();
+
+                    reader.Read();
+                    result = reader.GetInt32(0).ToString();
+
+                    reader.Close();
+                }
+            }
+            catch
+            {
+
+            }
+            return result;
+        }//END OF GET PART NAME
+
+        internal string getWorkstation(string partName, string partID)
+        {
+            string result = "";
+
+            string SQLServerName = ConfigurationManager.AppSettings["SQLConnection"];
+            string connectionString = "Data Source=" + SQLServerName + ";Initial Catalog=FogLampAssemblyCT;" +
+                "Integrated Security=True;Persist Security Info=False;Pooling=False;" +
+                "MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;Command Timeout=0";
+            SqlCommand getInfo;
+
+            string command = "SELECT WorkstationID FROM Workstation WHERE " + partName + "BinID = " + partID + ";";
+
+            try
+            {
+                using (SqlConnection connection = new SqlConnection(connectionString))
+                {
+                    connection.Open();
+                    getInfo = new SqlCommand(command, connection);
+                    SqlDataReader reader = getInfo.ExecuteReader();
+
+                    reader.Read();
+                    result = reader.GetInt32(0).ToString();
+
+                    reader.Close();
+                }
+            }
+            catch
+            {
+
+            }
+            return result;
+        }//END OF GET WORKSTATION
 
     }
 }

@@ -13,8 +13,11 @@ public class Example
     private static System.Timers.Timer checkTimer;
     private static async Task Main()
     {
+        UserInterface.topLine();
+
         //Gets info from app.config
         string serverIp = ConfigurationManager.AppSettings["ServerIP"];
+        string serverPort = ConfigurationManager.AppSettings["ServerPort"];
         string port = ConfigurationManager.AppSettings["UsePort"];
 
         string localIp = await getLanIp();
@@ -25,7 +28,7 @@ public class Example
         Sql sql = new Sql();
 
         //REPLACE 15000 WITH APP SETTING SERVER PORT
-        await sendServerInfo(serverIp, "15000", runnerInfo);
+        await sendServerInfo(serverIp, serverPort, runnerInfo);
 
         TcpListener listener = new TcpListener(IPAddress.Parse(localIp), int.Parse(port));
         listener.Start();
@@ -112,6 +115,7 @@ public class Example
             if (parseData[0].ToUpper() == "REFILL")
             {
                 Storage.binId.Add(parseData[1]);
+                UserInterface.needRefill(parseData[1]);
             }
         }
     }

@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\assembly line kanban\\assembly line kanban\\assemblyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|solutionrelative:assembly line kanban\\assemblyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\assembly line kanban\\assembly line kanban\\assemblyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|solutionrelative:assembly line kanban\\assemblyline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\assembly line kanban\\assembly line kanban\\sqlclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|solutionrelative:assembly line kanban\\sqlclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|c:\\users\\connar\\documents\\github\\asqlproject\\assembly line kanban\\assembly line kanban\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{038FA8B1-A601-43BB-BB05-66C4A544C78C}|Assembly Line Kanban\\Assembly Line Kanban.csproj|solutionrelative:assembly line kanban\\storage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "sqlClass.cs",
+              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\sqlClass.cs",
+              "RelativeDocumentMoniker": "Assembly Line Kanban\\sqlClass.cs",
+              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\sqlClass.cs",
+              "RelativeToolTip": "Assembly Line Kanban\\sqlClass.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwBwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:18:54.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Storage.cs",
+              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\Storage.cs",
+              "RelativeDocumentMoniker": "Assembly Line Kanban\\Storage.cs",
+              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\Storage.cs",
+              "RelativeToolTip": "Assembly Line Kanban\\Storage.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T00:40:49.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssemblyLine.cs",
+              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\AssemblyLine.cs",
+              "RelativeDocumentMoniker": "Assembly Line Kanban\\AssemblyLine.cs",
+              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\AssemblyLine.cs*",
+              "RelativeToolTip": "Assembly Line Kanban\\AssemblyLine.cs*",
+              "ViewState": "AgIAADgAAAAAAAAAAIAwwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T00:47:16.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyLine.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\AssemblyLine.cs",
+              "RelativeDocumentMoniker": "Assembly Line Kanban\\AssemblyLine.cs",
+              "ToolTip": "C:\\Users\\Connar\\Documents\\GitHub\\ASQLProject\\Assembly Line Kanban\\Assembly Line Kanban\\AssemblyLine.cs [Design]*",
+              "RelativeToolTip": "Assembly Line Kanban\\AssemblyLine.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T00:35:09.599Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
